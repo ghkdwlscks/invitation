@@ -173,6 +173,10 @@ svg {
   inset: 0;
   transform: translate(4px, -6px) rotate(-1.6deg);
 }
+/* 인생네컷을 누르면 갤러리(함께한 순간들)로 내려간다 */
+.fourcut-link {
+  display: block;
+}
 .fourcut-print-front {
   position: relative;
   z-index: 2;
